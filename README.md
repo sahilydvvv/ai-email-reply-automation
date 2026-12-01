@@ -72,3 +72,7 @@ flowchart TD
 ## Disclaimer
 
 This project is intended for personal productivity and experimentation with AI-powered workflow automation. Always review generated email drafts before sending.
+
+## Workflow Overview
+
+![n8n Workflow](images/workflow.png)
